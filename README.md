@@ -1,8 +1,8 @@
 # Solidity smart-contract flattened source file generation
 
-[![Build Status](https://travis-ci.org/poanetwork/solidity-flattener.svg?branch=master)](https://travis-ci.org/poanetwork/solidity-flattener)
-[![Known Vulnerabilities](https://snyk.io/test/github/poanetwork/solidity-flattener/badge.svg)](https://snyk.io/test/github/poanetwork/solidity-flattener)
-[![Coverage Status](https://coveralls.io/repos/github/poanetwork/solidity-flattener/badge.svg?branch=master)](https://coveralls.io/github/poanetwork/solidity-flattener?branch=master)
+[![Build Status](https://travis-ci.org/victorykop/solidity-flattener.svg?branch=master)](https://travis-ci.org/poanetwork/solidity-flattener)
+[![Known Vulnerabilities](https://snyk.io/test/github/victorykop/solidity-flattener/badge.svg)](https://snyk.io/test/github/victorykop/solidity-flattener)
+[![Coverage Status](https://coveralls.io/repos/github/victorykop/solidity-flattener/badge.svg?branch=master)](https://coveralls.io/github/victorykop/solidity-flattener?branch=master)
 
 ## Utility to combine all imports to one flatten .sol file
 
@@ -20,7 +20,7 @@ It will save flattened source of Solidity smart-contract into `./out` directory
 
 
 ```
-git clone https://github.com/poanetwork/solidity-flattener
+git clone https://github.com/victorykop/solidity-flattener
 cd solidity-flattener
 npm install
 ```
